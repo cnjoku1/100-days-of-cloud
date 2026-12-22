@@ -1,1 +1,1 @@
-# 100-days-of-devops-cloud
+# 100-days-of-cloud
